@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - Frontend Developer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <article data-testid="test-profile-card" class="profile-card">
+            <!-- Avatar Section -->
+            <figure class="profile-avatar">
+                <img 
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix&scale=80" 
+                    alt="Profile picture of a frontend developer"
+                    data-testid="test-user-avatar"
+                    class="avatar-image"
+                >
+            </figure>
+
+            <!-- Profile Information Section -->
+            <section class="profile-info">
+                <header>
+                    <h2 data-testid="test-user-name" class="user-name">OJENIYI GBENGA SUNDAY</h2>
+                </header>
+
+                <p data-testid="test-user-bio" class="user-bio">
+                    Passionate frontend developer crafting beautiful and responsive web experiences. Coffee enthusiast and open-source contributor.
+                    
+                     Federal University of Technology, Akure, Ondo State, Nigeria. I am a frontend developer with a strong passion for creating beautiful and responsive web applications. With a keen eye for design and a deep understanding of user experience, I strive to build interfaces that are not only visually appealing but also intuitive and user-friendly. I am always eager to learn new technologies and stay updated with the latest trends in web development. When I'm not coding, you can find me exploring new coffee shops or contributing to open-source projects.
+                </p>
+
+                <!-- Current Time Display -->
+                <div class="time-display">
+                    <small>Last updated:</small>
+                    <span data-testid="test-user-time" class="user-time" aria-live="polite" aria-label="Current time in milliseconds">
+                        --
+                    </span>
+                </div>
+            </section>
+
+            <!-- Social Links Section -->
+            <nav class="social-section">
+                <p class="section-label">Connect with me</p>
+                <ul data-testid="test-user-social-links" class="social-links">
+                    <li>
+                        <a 
+                            href="https://twitter.com" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            data-testid="test-user-social-twitter"
+                            class="social-link twitter"
+                            title="Visit Twitter profile"
+                        >
+                            Twitter
+                        </a>
+                    </li>
+                    <li>
+                        <a 
+                            href="https://github.com" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            data-testid="test-user-social-github"
+                            class="social-link github"
+                            title="Visit GitHub profile"
+                        >
+                            GitHub
+                        </a>
+                    </li>
+                    <li>
+                        <a 
+                            href="https://linkedin.com" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            data-testid="test-user-social-linkedin"
+                            class="social-link linkedin"
+                            title="Visit LinkedIn profile"
+                        >
+                            LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a 
+                            href="https://codepen.io" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            data-testid="test-user-social-codepen"
+                            class="social-link codepen"
+                            title="Visit CodePen profile"
+                        >
+                            CodePen
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Hobbies Section -->
+            <section class="interests-section">
+                <h3 class="section-title">Hobbies</h3>
+                <ul data-testid="test-user-hobbies" class="interests-list">
+                    <li>Web Design</li>
+                    <li>JavaScript Development</li>
+                    <li>UI/UX Design</li>
+                    <li>Open Source</li>
+                    <li>Tech Writing</li>
+                </ul>
+            </section>
+
+            <!-- Dislikes Section -->
+            <section class="interests-section">
+                <h3 class="section-title">Dislikes</h3>
+                <ul data-testid="test-user-dislikes" class="interests-list">
+                    <li>Messy Code</li>
+                    <li>Poor User Experience</li>
+                    <li>Browser Inconsistencies</li>
+                    <li>Unoptimized Performance</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

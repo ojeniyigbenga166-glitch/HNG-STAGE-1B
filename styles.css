@@ -1,0 +1,386 @@
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+main {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* ============================================
+   PROFILE CARD - MAIN CONTAINER
+   ============================================ */
+
+.profile-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.profile-card:hover {
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   AVATAR SECTION
+   ============================================ */
+
+.profile-avatar {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.avatar-image {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #667eea;
+    object-fit: cover;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.profile-card:hover .avatar-image {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* ============================================
+   PROFILE INFO SECTION
+   ============================================ */
+
+.profile-info {
+    text-align: center;
+}
+
+.profile-info header {
+    margin-bottom: 0.5rem;
+}
+
+.user-name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #2d3748;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.user-bio {
+    font-size: 0.95rem;
+    color: #718096;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* Time Display */
+.time-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: #a0aec0;
+    background: #f7fafc;
+    padding: 0.75rem;
+    border-radius: 8px;
+}
+
+.user-time {
+    font-weight: 600;
+    color: #667eea;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+}
+
+/* ============================================
+   SOCIAL LINKS SECTION
+   ============================================ */
+
+.social-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.social-link {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+/* Individual social link colors */
+.social-link.twitter {
+    background: #1DA1F2;
+    color: white;
+}
+
+.social-link.twitter:hover,
+.social-link.twitter:focus {
+    background: #1a8cd8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(29, 161, 242, 0.3);
+}
+
+.social-link.github {
+    background: #333;
+    color: white;
+}
+
+.social-link.github:hover,
+.social-link.github:focus {
+    background: #1a1a1a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(51, 51, 51, 0.3);
+}
+
+.social-link.linkedin {
+    background: #0077B5;
+    color: white;
+}
+
+.social-link.linkedin:hover,
+.social-link.linkedin:focus {
+    background: #006192;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 119, 181, 0.3);
+}
+
+.social-link.codepen {
+    background: #1abf89;
+    color: white;
+}
+
+.social-link.codepen:hover,
+.social-link.codepen:focus {
+    background: #148f6e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 191, 137, 0.3);
+}
+
+.social-link:focus-visible {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* ============================================
+   INTERESTS SECTIONS
+   ============================================ */
+
+.interests-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #667eea;
+    text-align: center;
+}
+
+.interests-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    justify-content: center;
+}
+
+.interests-list li {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.interests-list li:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* ============================================
+   TABLET LAYOUT (Medium screens)
+   ============================================ */
+
+@media (min-width: 768px) {
+    .profile-card {
+        grid-template-columns: auto 1fr;
+        padding: 2.5rem;
+        gap: 2rem;
+        align-items: start;
+    }
+
+    .profile-avatar {
+        justify-content: flex-start;
+        grid-column: 1;
+        grid-row: 1 / 4;
+    }
+
+    .profile-info {
+        text-align: left;
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .user-name {
+        font-size: 2rem;
+    }
+
+    .social-section {
+        align-items: flex-start;
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .social-links {
+        justify-content: flex-start;
+    }
+
+    .section-label {
+        align-self: flex-start;
+    }
+
+    .interests-section {
+        grid-column: 1 / 3;
+    }
+
+    .interests-list {
+        justify-content: flex-start;
+    }
+
+    .time-display {
+        justify-content: flex-start;
+    }
+}
+
+/* ============================================
+   DESKTOP LAYOUT (Large screens)
+   ============================================ */
+
+@media (min-width: 1024px) {
+    body {
+        padding: 2rem;
+    }
+
+    .profile-card {
+        padding: 3rem;
+        gap: 2.5rem;
+    }
+
+    .avatar-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    .user-name {
+        font-size: 2.25rem;
+    }
+
+    .user-bio {
+        font-size: 1rem;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY FOCUS STATES
+   ============================================ */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .profile-card {
+        box-shadow: none;
+        border: 1px solid #e2e8f0;
+    }
+
+    .time-display {
+        background: #e2e8f0;
+    }
+}
+
+/* ============================================
+   ANIMATION KEYFRAMES (subtle entrance)
+   ============================================ */
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-card {
+    animation: slideInUp 0.6s ease-out;
+}
